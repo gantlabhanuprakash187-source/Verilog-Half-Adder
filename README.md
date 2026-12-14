@@ -18,13 +18,11 @@ Outputs:
 - Carry = A AND B
 
 ## Truth Table
-
-| A | B | Sum | Carry |
-| 0 | 0 | 0 | 0 |
-| 0 | 1 | 1 | 0 |
-| 1 | 0 | 1 | 0 |
-| 1 | 1 | 0 | 1 |
-
+A     B     SUM    CARRY
+0     0      0       0
+0     1      1       0
+1     0      1       0
+1     1      0       1
 ## Tools Used
 
 - Xilinx Vivado
