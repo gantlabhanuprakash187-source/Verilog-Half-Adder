@@ -1,4 +1,4 @@
-HALF ADDER DESIGN USING VERILOG HDL 
+# Half Adder Design Using Verilog HDL 
 ## Project Overview
 
 Designed and implemented a Half Adder circuit using Verilog HDL in Xilinx Vivado.
